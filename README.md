@@ -1,16 +1,15 @@
-# Hoàng Quốc Việt
+# Hoàng Quốc Việt
 **`Fullstack Developer`**
 
-I’m a passionate Full Stack Developer dedicated to turning ideas into impactful, real-world solutions through clean and efficient code. I specialize in modern web technologies and enjoy creating scalable, user-friendly applications that deliver great user experiences.
+I’m a Fullstack Developer focused on building reliable, maintainable web applications with .NET and Angular.
 
-- 🌱 Currently working on **C# + Angular projects**
-- 📚 Currently learning **Angular**
-- 💬 Ask me about **C#**, **Angular**, **SQL Server**
-- 📫 Reach me at: **hoangquocviet.dev@gmail.com**
+- Fullstack Developer at **SoftDreams**
+- Working with **C#**, **ASP.NET Core**, **Angular**, and **SQL Server**
+- Reach me at: **hoangquocviet.dev@gmail.com**
 
 ---
 
-## 🌐 Contact
+## Contact
 <p align="left">
 <a href="https://www.linkedin.com/in/hoangquocviet-dev/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -25,14 +24,14 @@ I’m a passionate Full Stack Developer dedicated to turning ideas into impactfu
 
 ---
 
-## 🏆 GitHub Achievements & Trophies
+## GitHub Achievements & Trophies
 <p align="center">
   <img src="https://github-profile-trophies.vercel.app/?username=hoangquocviet-dev&theme=tokyo-night&row=1&column=7&margin-w=10" width="100%"/>
 </p>
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Backend
 <p>
@@ -64,7 +63,7 @@ I’m a passionate Full Stack Developer dedicated to turning ideas into impactfu
 
 ---
 
-## 📊 Stats & Streak
+## Stats & Streak
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=hoangquocviet-dev&theme=tokyo-night&hide_border=true" height="175"/>
   <img src="https://stats.dooboo.io/api/github-stats-advanced?login=hoangquocviet-dev&startDate=live_202611180830" height="175"/>
@@ -72,20 +71,17 @@ I’m a passionate Full Stack Developer dedicated to turning ideas into impactfu
 
 ---
 
-## 📌 Featured Repositories
-- 🏛️ **[csharp-design-patterns](https://github.com/hoangquocviet-dev/csharp-design-patterns)**: Collection of 50 C# (.NET 8/9) Clean Architecture and GoF Design Patterns.
-- 🎯 **[daily-leetcode](https://github.com/hoangquocviet-dev/daily-leetcode)**: Daily LeetCode challenges solved in C# (.NET) with automated xUnit test suites.
+## Featured Repositories
+- **[csharp-design-patterns](https://github.com/hoangquocviet-dev/csharp-design-patterns)**: Collection of C# (.NET) Clean Architecture and GoF Design Patterns with xUnit tests.
+- **[daily-leetcode](https://github.com/hoangquocviet-dev/daily-leetcode)**: Daily LeetCode challenges solved in C# (.NET) with automated xUnit test suites.
+- **[ai-agent-workforce](https://github.com/hoangquocviet-dev/ai-agent-workforce)**: Reusable AI agent skills and automated verification workflows.
 
 ---
 
-## 🎮 Contribution Game
+## Contribution Graph
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hoangquocviet-dev/hoangquocviet-dev/output/dist/pacman-contribution-graph-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hoangquocviet-dev/hoangquocviet-dev/output/dist/pacman-contribution-graph.svg">
 <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/hoangquocviet-dev/hoangquocviet-dev/output/dist/pacman-contribution-graph.svg">
 </picture>
-
----
-
-⭐ Generated with pacman contribution graph

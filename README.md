@@ -63,18 +63,17 @@ I’m a Fullstack Developer focused on building reliable, maintainable web appli
 
 ---
 
-## Stats & Streak
+## Contribution Streak
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=hoangquocviet-dev&theme=tokyo-night&hide_border=true" height="175"/>
-  <img src="https://stats.dooboo.io/api/github-stats-advanced?login=hoangquocviet-dev&startDate=live_202611180830" height="175"/>
 </div>
 
 ---
 
 ## Featured Repositories
-- **[csharp-design-patterns](https://github.com/hoangquocviet-dev/csharp-design-patterns)**: Collection of C# (.NET) Clean Architecture and GoF Design Patterns with xUnit tests.
+- **[csharp-design-patterns](https://github.com/hoangquocviet-dev/csharp-design-patterns)**: Collection of C# (.NET) Clean Architecture, OOP Principles and Design Patterns implementations with xUnit tests.
 - **[daily-leetcode](https://github.com/hoangquocviet-dev/daily-leetcode)**: Daily LeetCode challenges solved in C# (.NET) with automated xUnit test suites.
-- **[ai-agent-workforce](https://github.com/hoangquocviet-dev/ai-agent-workforce)**: Reusable AI agent skills and automated verification workflows.
+- **[ai-agent-workforce](https://github.com/hoangquocviet-dev/ai-agent-workforce)**: Specialized Multi-Agent Workforce & Curated Production-Grade AI Skills, Workflows & Toolkits.
 
 ---
 

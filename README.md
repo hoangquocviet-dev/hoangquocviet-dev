@@ -71,6 +71,8 @@ I’m a Fullstack Developer focused on building reliable, maintainable web appli
 ---
 
 ## Featured Repositories
+- **[clawd-desktop-pet](https://github.com/hoangquocviet-dev/clawd-desktop-pet)**: Interactive 60 FPS pixel desktop companion for Windows built with Python, PySide6, Win32 APIs, and optional Gemini/OpenAI AI director.
+- **[KLTN](https://github.com/hoangquocviet-dev/KLTN)**: EnTalk — AI-powered English pronunciation learning mobile app (React Native, TypeScript, Node.js, Firebase, Azure Speech, Gemini).
 - **[csharp-design-patterns](https://github.com/hoangquocviet-dev/csharp-design-patterns)**: Collection of C# (.NET) Clean Architecture, OOP Principles and Design Patterns implementations with xUnit tests.
 - **[daily-leetcode](https://github.com/hoangquocviet-dev/daily-leetcode)**: Daily LeetCode challenges solved in C# (.NET) with automated xUnit test suites.
 - **[ai-agent-workforce](https://github.com/hoangquocviet-dev/ai-agent-workforce)**: Specialized Multi-Agent Workforce & Curated Production-Grade AI Skills, Workflows & Toolkits.

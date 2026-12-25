@@ -18,7 +18,7 @@ I’m a passionate Full Stack Developer dedicated to turning ideas into impactfu
 <a href="mailto:hoangquocviet.dev@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://drive.google.com/file/d/1d2hfpH1Zv1ZrhI6yT1y1P_bUWXDaWPDI/view?usp=drive_link">
+<a href="https://drive.google.com/file/d/1h0pRRGMdzvlf6cTZaUeNS1e9C__aLJ5P/view?usp=sharing">
 <img src="https://img.shields.io/badge/Download_CV-E11936?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white"/>
 </a>
 </p>
